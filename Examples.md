@@ -1,7 +1,7 @@
 This is a collection of examples in order to quickly test different functionality.
 
 
-# Example (friendly) Errors
+# Friendly Errors
 
 ### HTML
 - [missing doctype](https://netizenorg.github.io/netitor/#code/eJyzyTC0y0jNyclXKM8vyklRtNEHCgAATc4G0w==)
