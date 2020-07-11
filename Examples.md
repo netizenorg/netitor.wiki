@@ -1,5 +1,4 @@
-This is a collection of examples in order to quickly test different functionality.
-
+This is a collection of examples in order to quickly test/demo different functionality.
 
 # Friendly Errors
 
@@ -25,10 +24,11 @@ This is a collection of examples in order to quickly test different functionalit
 - [avoid using "ad" in class/id values](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsknJLFPITLFVyk3MzFOy41JQsMkwVEjOSSwutlVKTFGy80jNyclXCM8vykmx0c8wBOrQB2qxAwAIzBWQ)
 - [avoid inline styling](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsknJLFPITLFVyk3MzFOy41JQsMkwVCguqcxJtVVKzs/JL7JSKEpNsVay80jNyclXCM8vykmx0c8wBGrVB+q1AwDqHBjV)
 - [avoid inline scripting](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsknJLFPITLFVyk3MzFOy41JQsMkwVMjPS87JTM62VUrMSS0q0VDPyFTXVLLzSM3JyVcIzy/KSbHRzzAEatYH6rYDABN/GSA=)
-- [html basic template: missing language attribute](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsoFQnDYZqYkpdlwKQADk6EN4nDZJ+SmVEFGbDEM7j9ScnHyF8PyinBRFoBpDkAp9iBIgF2wQAOALGew=)
-- [html basic template: missing charset](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsgFRCjmJeem2Sql5uqHBSnZcnDYZqYkpdlwKQADk6EN4nDZJ+SmVEFGbDEM7j9ScnHyF8PyinBRFoBpDkAp9iBIgF2w4AHdRHdc=)
-- [html basic template: missing title element](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsgFRCjmJeem2Sql5uqHBSnZcnDYZqYkpQJrTJje1JFEhOSOxqDi1xFaptCRN1wKsQB+qwiYpP6XSjgskAmEBZcDmAgA3pB23)
+- [HTML basic template: missing language attribute](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsoFQnDYZqYkpdlwKQADk6EN4nDZJ+SmVEFGbDEM7j9ScnHyF8PyinBRFoBpDkAp9iBIgF2wQAOALGew=)
+- [HTML basic template: missing charset](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsgFRCjmJeem2Sql5uqHBSnZcnDYZqYkpdlwKQADk6EN4nDZJ+SmVEFGbDEM7j9ScnHyF8PyinBRFoBpDkAp9iBIgF2w4AHdRHdc=)
+- [HTML basic template: missing title element](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsgFRCjmJeem2Sql5uqHBSnZcnDYZqYkpQJrTJje1JFEhOSOxqDi1xFaptCRN1wKsQB+qwiYpP6XSjgskAmEBZcDmAgA3pB23)
 
-
-
-[Test CSS Selector info](https://netizenorg.github.io/netitor/#code/eJyNkLFOwzAURWfyFQ+HqdAGMQbHCzDDwIIQw6vtJlZd27JdlArx7ziJW7VSpSJFkZJ73rXfodfPr0/vH28v0MWNZgUNcaclK64KgBn8QJR9nEePJqys39SwdU56jkE+wm9ChPoGBphAoYLTuKthqS1fT2lwaO7GdIl83Xq7NWLOrba+hpJzfugoowxxwKwXMoUProdgtRLgpZiohUORiPQWyrQJuXf9lOBnVFHLr5Tmbrf1Tst92nm5akgXowt1VckeNylcWN+So5HDOblt1pBMHlM2iWhPim8acqhaWRPno78aVESt8oIIt/vr557WS2mmEKCgVZZe0MGnEg0ZfBDgGkNoSBolLKF08MnytUKaGj6H/wjTjiVhsVMB0oMwVNAKT4BzEv454qx1Iw+jn4aggb2hCxXl6SZnYFqlxVnxB4yyz94=)
+# Edu Info
+- [simple HTML page](https://netizenorg.github.io/netitor/#code/eJx1kDFPxDAMhef2V7jZc6ED0gmlXYARcRIgxITS1JcEpUnVukL995iWQyxksZ7ll8/Purp7vH1+O92DpyG2pf4uEE1yjcAkX55EWxbao+nbEvjpSkoI6ZzBdHkhII8wGofgMs7gcUKQki2FHpAMWG+mGakRC53lUfz8QYEitg8rnNip1S4Zo3ZOobvcr394NifCxLAMHUIf5jGaFXvI6T/+ZrXswWkXLH0NG6kRbkKkkJxoXzHaPGDF6Pp3MAwO5sk2whONN0pZjNhNgdZPe+BpFQYGzvX11buKIcpu6eTx8DE6ASZyVO4B9y5h1WUNzrfnYth26y9B0XIk): double click on any elements or attributes on the page to learn what they do.
+- [CSS properties, values, etc](file:///home/nbriz/PROJECTS/NETIZEN/PROJECTS/NETNET/netitor/index.html#code/eJyNU01v3CAQPe/+iln3kkYidBWttHJYX9Ieq0baRlFOFR9jmwaDBbipU+W/h93FkVVpq3IZmJnH48GDrT5/u/3+ePcF2tiZaskOAQy3za5AS+73RbVcsBa5qpaQBlsRAtrWDrhwQ4TYIvS8QWgcBmjRIxCSIAvWYeQgW+4Dxl0xxJpsi7xH1NFg9XWEu4Rk9LQ8lUIcpzkAvYTb/R6kU/P9L2kul965CH/yChJxx7Ul0hnnS/CobnLpNccchFPjDCa4fGq8G6yaoB+klGew7XqGzO2/uL+Yc3+8ee+onY0k6Bcs4Xrb//6rUPNOm7GEwG0gAb2uz7DqrpnrfEbxpCMRziv0xHOlh1DCejMnIJ17+XfHfxRLSEkIzmh1XuVrPiaj+fEWjJ4Ms2CHq54ZRybVaJNrHAgEpUNv+IgKnD1npCNUJgz6yRUsvcHRMrui8YhR26aoHtBI1+EqUa/fGw/XFrzcFW2MfUmpRIPC6zg+y6vUTXWXCMN68+kHNdoQMQiyvfrZNwVwkzybcpByk2vpdIyk76QrkR0/zRs6BuiZ): double click on different pieces of the CSS code to learn what they do.
+- [CSS selectors](https://netizenorg.github.io/netitor/#code/eJyNkLFOwzAURWfyFQ+HqdAGMQbHCzDDwIIQw6vtJlZd27JdlArx7ziJW7VSpSJFkZJ73rXfodfPr0/vH28v0MWNZgUNcaclK64KgBn8QJR9nEePJqys39SwdU56jkE+wm9ChPoGBphAoYLTuKthqS1fT2lwaO7GdIl83Xq7NWLOrba+hpJzfugoowxxwKwXMoUProdgtRLgpZiohUORiPQWyrQJuXf9lOBnVFHLr5Tmbrf1Tst92nm5akgXowt1VckeNylcWN+So5HDOblt1pBMHlM2iWhPim8acqhaWRPno78aVESt8oIIt/vr557WS2mmEKCgVZZe0MGnEg0ZfBDgGkNoSBolLKF08MnytUKaGj6H/wjTjiVhsVMB0oMwVNAKT4BzEv454qx1Iw+jn4aggb2hCxXl6SZnYFqlxVnxB4yyz94=): double click on any of the comlex CSS Selectors to get a plain English description of which elements on the page they will effect
