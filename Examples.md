@@ -63,63 +63,61 @@ This is a collection of examples in order to quickly test/demo different functio
 
 ### JavaScript
 
-- (missing semicolon)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAouT8vOIShQoFWwVDAzAnPydVLyc/XaNCE6TARh+qGgDUahSx]
-- (unecessary semicolon)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzs8rLlGoULBVMDQwsLaGiuTnpOrl5KdrVGhy2ehDFQMAy3UU7Q==]
-- (unecessary 0's)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzs8rLlGoULBVMDAwMIQK5Oek6uXkp2tUaHLZ6EPVAgC31hSn]
-- (unecessary dot)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzs8rLlGoULBVMNSDcvNzUvVy8tM1KjS5bPShKgGV3xRF]
-- (unecessary bracket syntax)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzs8rLlGoULBVKM/MS8kvj1bPzMtLLQrPTCnJUI+FKsjPSdXLyU/XqNDkstGH6gUAeLgboA==]
-- (unecessary undefined)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlDISS1RqFCwVSjNS0lNy8xLTQGKJefnFefnpOrl5KdrVGhy2ehDlQMAGCEWtg==]
-- (reassigning const variables)[file:///home/nbriz/PROJECTS/NETIZEN/PROJECTS/NETNET/netitor/index.html#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAIoXk/LziEoUKBVsFQwMDkACIaWQAk8rPSdXLyU/XqNAEqbfRh2oGANiqFww=]
-- (undefined const variables)[file:///home/nbriz/PROJECTS/NETIZEN/PROJECTS/NETNET/netitor/index.html#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAIoXk/LziEoUKGDM/J1UvJz9do0ITJG+jD1UMALleFD0=]
-- (unclosed regex)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAIoXk/LziEoUKBVsF/cQk7WSYUH5Oql5OfrpGhSZInY0+VBMAV3EWOg==]
-- (invalid regex)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAIoXk/LziEoUKBVsFfXstNbdgF32YaH5Oql5OfrpGhSZIqY0+VB8AhoIWhA==]
-- (comment missing closing)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAIgV9LYXk/Nzc1LwSkICNPlQWAJ9aD1Q=]
-- (comment missing opening)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAIoXk/Nzc1LwSBS19kICNPlQWAKTGD1Q=]
-- (unmatched token, ex1)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAIoXMNAWNzLy81KLwzJSSDE2FaoXk/Lzi/JxUvZz8dGQZkHobfahmAFtNGs8=]
-- (unmatched token, ex2)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAosw0BY3MvLzUovDMlJIMhWqgkIJCcn5ecX5Oql5OfjqSpCZQrhaky0YfagQA6Ygbtw==]
-- (unmatched token, ex3)[https://netizenorg.github.io/netitor/file:///home/nbriz/PROJECTS/NETIZEN/PROJECTS/NETNET/netitor/index.html#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAouT8vOL8nFS9nPx0jcy8vNSi8MyUkgyQnI0+VCEAjkIUbw==]
-- (missing syntax, ex1)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAouLyzJLkDAWNzLy81CKP1Mz0jBJNhWqghIJCcmJxqoKxiYGVQnJ+XnF+TqpeTn66hnp5ZkpJhkJmMUiqoEJd01ohqSg1MRuhxdDIwgCHFpAUqp5akDNs9KFuAgCC8DN4]
-- (missing syntax, ex2)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAouLyzJLkDAWNzLy81CKP1Mz0jBJNhWqghIJCcmJxqoKxiYGVQnJ+XnF+TqpeTn66hnp5ZkpJhkJmMUiqoEJd01ohqSg1MRtiHJeNPtR4AGOyI3k=]
-- (missing syntax, ex3)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBQKCmq5LLRhwoAAABODLM=]
-- (missing syntax, ex4)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBQKCmqVIjmstGHCgEAGI0NLg==]
-- (missing break)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAoLs8sSc5Q0MjMy0stCs9MKcnQVKgGiisoJCcWpyoYWCkk5+cV5+ek6uXkp2uoZxYrGKhrWiMUGGIqMAQqUEgqSk3MBiqr5bLRh9oGAL0yKE4=]
-- (unclosed string)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAouT8vOIShQoFWwX1jNScnHyF8vyinBSoRH5Oql5OfrpGhSZIsY0+VCcA+p0Y/Q==]
-- (expected identifier)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAouT8vOL8nFS9nPx0DVVNkJiNPlQBAOB+EKE=]
-- (bad assignment)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAouT8vOIShQoFWwVDAwMFbW0FIwOoaH5Oql5OfrpGhSZIpY0+VBsAaucWAw==]
-- (undefined variable)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAouT8vOL8nFS9nPx0jQpNkJiNPlQBAOVbEPQ=]
-- (unused variable)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAouT8vOIShQoFWwVDAwMgHyhoow9VAQDcnQ/V]
-- (redefined variable)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzs8rLlHIzMtLLQrPTCnJULBVMDQw4LLRhyoBACccEqU=]
-- (keyword as variable name)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzs8rLlEoSyxSsFUwMuCy0YdKAQCQBg+j]
-- (function missing name)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlDgUkgrzUsuyczPU9DQVKgGiigk5+cV5+ek6uXkp2uol6QWl6hrcinUgmQUuGz0oVoBAPAYLQ==]
-- (calling function declaration)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlDgUkgrzUsuyczPUyhJLS5R0NBUqAYKKyTn5xXn56Tq5eSna6iDZNQ1uRRqNTTBWpAlQXIgUaC4jT7UXABkZiFG]
-- (class: setter missing getter)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAouScxOJihZDU4hKFaiBXQaE4tUQhN1VBQ1OhWqEWKFILVZefV5yfk6qXk5+uAVKtCVbMZaMPNQ0Aw4YcmQ==]
-- (class: bad method definition)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzkksLlYISS0uUagGchUUilNLSgsUbBU0NKECCgpgqpYLgpPz84rzc1L1cvLTNUDaNLls9KHGAQDcGhz/]
-- (class: duplicate method name)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzkksLlYISS0uUagGchUUiksSSzKTFfLzUhU0NBWqa3EJgnByfl5xfk6qXk5+ugbICE0uG32o0QDQDiME]
-- (unreachable line)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzs8rLlGoULBVMDQwAPKLyzNLkjMUNCo0FaqBXKCCxOJUBUMrMBuiPD8nVS8nP11DPbNYwVBd0xoqlVSUmpgN4xhZYSg1wqK0lstGH+oWAF4LK+I=]
-- (obsolete syntax)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIyy9SSE1MztAoSyzKTEzKSVXIzFPIT8pKTS7RVKgGKlBQKC5JLEnNTc0rAfJquWz0oZoBgCAbEg==]
-- (misplaced label)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlDIS8xNtVIwNgAyk/PzivNzUvVy8tM1QMKaXDb6UIUAg2oUMQ==]
-- (missing template string close)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBQSM7PKy5RqFCwVUjISM3JyVcozy/KSYHJ5Oek6uXkp2tUaHLZ6EN1AQC61xji]
-- (declaration order)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzs8rzs9J1cvJT9eo0IQKlChUKNgqGBoYcNnoQ5UCALi5FHc=]
-- (required function scope)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlDISy3XK0ksSk8t4bLRhwoDAFtIDzM=]
-- (invalid meta property)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIK81LLsnMz1MoSS0uUdDQVKgGCiooZKZp5KWW66UlFpXAhBQUkvPzivNzUvVy8tM11DNSc3Ly1TXBUrVcEAxEIGM0NLls9KFWAADLAiND]
-- (instanceof error)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlDITFPQMDRSyMwrLknMS07NT1MwNNJUqAbKKCgk5+cV5+ek6uXkp2uoZ6Tm5OSrawIlarls9KEGAACiBxqm]
-- (default value on rest param)[https://netizenorg.github.io/netitor/#code/eJw9jrEOgjAYhPc+xbm1kVTQUSAx6qyDi3P9BZLSkr+ti+HdRQMud8N9l3zl6nQ53u7XM9rY21qUwXA3xFoAz+RM7LxDSL3UWseWDtwEVCjyXOE9IQBTTOwwb5rpkQxJOTC9Op9CBpOYyUWFqp4v/9MCYb1Qv31UU41iCuNd8Ja09Y38ShQZthl2Su1FuZlFP9SNOx0=]
-- (bad use of super)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAoLi1ILdLQ5LLRh4oBACpZDbQ=]
-- (avoid var)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAoSyxSqFCwVTA0MOCy0YeKAwBXow4j]
-- (avoid array constructor)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzs8rLlGoULBVyEstV3AsKkqs1NCEiufnpOrl5KdrVGhy2ehDtQAAbE8XoA==]
-- (avoid object constructor)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzs8rLlGoULBVyEstV/BPykpNLtHQhErk56Tq5eSna1RoctnoQ/UAAIUQF/g=]
-- (avoid default params before regular ones)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIK81LLsnMz1MoSS0uUdBItDU00lFI0lSoBsopKCTn5xXn56Tq5eSnaySCxIGitUAMUqyhyWWjDzUIAI6+HKQ=]
-- (avoid document.write)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIyU8uzU3NK9ErL8osSdVQt8kwtCtJLS6x0Qcy1DW5bPShagHjbxWg]
-- (avoid eval)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBILUvM0VA3VNBWMFTX5LLRh8oAAG5XDkg=]
-- (avoid using cutting edge syntax)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzs8rzs9J1cvJT9eo0DHU0eSy0YfKAgDIYxDp]
-- (bad operator)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzs8rzs9J1cvJT9cwNFBQVDA00OSy0YcqAADw2REL]
-- (prefer isNaN)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlDITFPQyMzLSy0Kz0wpyVCwtbVV8Ev001SoBsopKACJWi4bfahyAPElFHA=]
-- (empty block)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAoKapUqAbSCgpAolYhObEkOUNBI1UTSZDLRh+qHgDUmBNk]
-- (Math is not a function)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzs8rLlGoULBV8E0sydDQhArl56Tq5eSna1RoctnoQ1UDAPE3FcE=]
-- (expecting conditional)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlDITFPQqFCwVTA0MNBUqAYKKCgAiVouG32oGgDxpw/m]
-- (avoid const in for loops)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIyy9S0EjOzysuUchUsFUwsAZSNgqGBmCGtramQjVQkYICSEV+TqpeTn66RqYmUKiWy0YfagoA5wkaXQ==]
-- (depreciated property)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAoz8xLyS/Xi48vKMovyY+P57LRh0oCAMUHEao=]
-- (typeof error)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlDITFPQKKksSM1PU8jMy0stCs9MKclQsLW1VVAvyM8vUNdUqAaqUlBIzs8rzs9J1cvJT9dQL0pNTKlU1wRK1HLZ6EMNAwA+Ah9N]
-- (generator missing yield)[https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIK81LLsnMz9NSSMvP18jMS0mt0FSoBkooKCTn5xXn56Tq5eSnQyWAwrVcNvpQ3QCXVxtJ]
-
-
+- [missing semicolon](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAouT8vOIShQoFWwVDAzAnPydVLyc/XaNCE6TARh+qGgDUahSx)
+- [unecessary semicolon](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzs8rLlGoULBVMDQwsLaGiuTnpOrl5KdrVGhy2ehDFQMAy3UU7Q==)
+- [unecessary 0's](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzs8rLlGoULBVMDAwMIQK5Oek6uXkp2tUaHLZ6EPVAgC31hSn)
+- [unecessary dot](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzs8rLlGoULBVMNSDcvNzUvVy8tM1KjS5bPShKgGV3xRF)
+- [unecessary bracket syntax](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzs8rLlGoULBVKM/MS8kvj1bPzMtLLQrPTCnJUI+FKsjPSdXLyU/XqNDkstGH6gUAeLgboA==)
+- [unecessary undefined](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlDISS1RqFCwVSjNS0lNy8xLTQGKJefnFefnpOrl5KdrVGhy2ehDlQMAGCEWtg==)
+- [reassigning const variables](file:///home/nbriz/PROJECTS/NETIZEN/PROJECTS/NETNET/netitor/index.html#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAIoXk/LziEoUKBVsFQwMDkACIaWQAk8rPSdXLyU/XqNAEqbfRh2oGANiqFww=)
+- [undefined const variables](file:///home/nbriz/PROJECTS/NETIZEN/PROJECTS/NETNET/netitor/index.html#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAIoXk/LziEoUKGDM/J1UvJz9do0ITJG+jD1UMALleFD0=)
+- [unclosed regex](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAIoXk/LziEoUKBVsF/cQk7WSYUH5Oql5OfrpGhSZInY0+VBMAV3EWOg==)
+- [invalid regex](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAIoXk/LziEoUKBVsFfXstNbdgF32YaH5Oql5OfrpGhSZIqY0+VB8AhoIWhA==)
+- [comment missing closing](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAIgV9LYXk/Nzc1LwSkICNPlQWAJ9aD1Q=)
+- [comment missing opening](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAIoXk/Nzc1LwSBS19kICNPlQWAKTGD1Q=)
+- [unmatched token, ex1](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAIoXMNAWNzLy81KLwzJSSDE2FaoXk/Lzi/JxUvZz8dGQZkHobfahmAFtNGs8=)
+- [unmatched token, ex2](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAosw0BY3MvLzUovDMlJIMhWqgkIJCcn5ecX5Oql5OfjqSpCZQrhaky0YfagQA6Ygbtw==)
+- [unmatched token, ex3](https://netizenorg.github.io/netitor/file:///home/nbriz/PROJECTS/NETIZEN/PROJECTS/NETNET/netitor/index.html#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAouT8vOL8nFS9nPx0jcy8vNSi8MyUkgyQnI0+VCEAjkIUbw==)
+- [missing syntax, ex1](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAouLyzJLkDAWNzLy81CKP1Mz0jBJNhWqghIJCcmJxqoKxiYGVQnJ+XnF+TqpeTn66hnp5ZkpJhkJmMUiqoEJd01ohqSg1MRuhxdDIwgCHFpAUqp5akDNs9KFuAgCC8DN4)
+- [missing syntax, ex2](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAouLyzJLkDAWNzLy81CKP1Mz0jBJNhWqghIJCcmJxqoKxiYGVQnJ+XnF+TqpeTn66hnp5ZkpJhkJmMUiqoEJd01ohqSg1MRtiHJeNPtR4AGOyI3k=)
+- [missing syntax, ex3](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBQKCmq5LLRhwoAAABODLM=)
+- [missing syntax, ex4](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBQKCmqVIjmstGHCgEAGI0NLg==)
+- [missing break](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAoLs8sSc5Q0MjMy0stCs9MKcnQVKgGiisoJCcWpyoYWCkk5+cV5+ek6uXkp2uoZxYrGKhrWiMUGGIqMAQqUEgqSk3MBiqr5bLRh9oGAL0yKE4=)
+- [unclosed string](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAouT8vOIShQoFWwX1jNScnHyF8vyinBSoRH5Oql5OfrpGhSZIsY0+VCcA+p0Y/Q==)
+- [expected identifier](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAouT8vOL8nFS9nPx0DVVNkJiNPlQBAOB+EKE=)
+- [bad assignment](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAouT8vOIShQoFWwVDAwMFbW0FIwOoaH5Oql5OfrpGhSZIpY0+VBsAaucWAw==)
+- [undefined variable](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAouT8vOL8nFS9nPx0jQpNkJiNPlQBAOVbEPQ=)
+- [unused variable](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAouT8vOIShQoFWwVDAwMgHyhoow9VAQDcnQ/V)
+- [redefined variable](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzs8rLlHIzMtLLQrPTCnJULBVMDQw4LLRhyoBACccEqU=)
+- [keyword as variable name](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzs8rLlEoSyxSsFUwMuCy0YdKAQCQBg+j)
+- [function missing name](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlDgUkgrzUsuyczPU9DQVKgGiigk5+cV5+ek6uXkp2uol6QWl6hrcinUgmQUuGz0oVoBAPAYLQ==)
+- [calling function declaration](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlDgUkgrzUsuyczPUyhJLS5R0NBUqAYKKyTn5xXn56Tq5eSna6iDZNQ1uRRqNTTBWpAlQXIgUaC4jT7UXABkZiFG)
+- [class: setter missing getter](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAAouScxOJihZDU4hKFaiBXQaE4tUQhN1VBQ1OhWqEWKFILVZefV5yfk6qXk5+uAVKtCVbMZaMPNQ0Aw4YcmQ==)
+- [class: bad method definition](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzkksLlYISS0uUagGchUUilNLSgsUbBU0NKECCgpgqpYLgpPz84rzc1L1cvLTNUDaNLls9KHGAQDcGhz/)
+- [class: duplicate method name](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzkksLlYISS0uUagGchUUiksSSzKTFfLzUhU0NBWqa3EJgnByfl5xfk6qXk5+ugbICE0uG32o0QDQDiME)
+- [unreachable line](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzs8rLlGoULBVMDQwAPKLyzNLkjMUNCo0FaqBXKCCxOJUBUMrMBuiPD8nVS8nP11DPbNYwVBd0xoqlVSUmpgN4xhZYSg1wqK0lstGH+oWAF4LK+I=)
+- [obsolete syntax](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIyy9SSE1MztAoSyzKTEzKSVXIzFPIT8pKTS7RVKgGKlBQKC5JLEnNTc0rAfJquWz0oZoBgCAbEg==)
+- [misplaced label](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlDIS8xNtVIwNgAyk/PzivNzUvVy8tM1QMKaXDb6UIUAg2oUMQ==)
+- [missing template string close](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBQSM7PKy5RqFCwVUjISM3JyVcozy/KSYHJ5Oek6uXkp2tUaHLZ6EN1AQC61xji)
+- [declaration order](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzs8rzs9J1cvJT9eo0IQKlChUKNgqGBoYcNnoQ5UCALi5FHc=)
+- [required function scope](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlDISy3XK0ksSk8t4bLRhwoDAFtIDzM=)
+- [invalid meta property](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIK81LLsnMz1MoSS0uUdDQVKgGCiooZKZp5KWW66UlFpXAhBQUkvPzivNzUvVy8tM11DNSc3Ly1TXBUrVcEAxEIGM0NLls9KFWAADLAiND)
+- [instanceof error](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlDITFPQMDRSyMwrLknMS07NT1MwNNJUqAbKKCgk5+cV5+ek6uXkp2uoZ6Tm5OSrawIlarls9KEGAACiBxqm)
+- [default value on rest param](https://netizenorg.github.io/netitor/#code/eJw9jrEOgjAYhPc+xbm1kVTQUSAx6qyDi3P9BZLSkr+ti+HdRQMud8N9l3zl6nQ53u7XM9rY21qUwXA3xFoAz+RM7LxDSL3UWseWDtwEVCjyXOE9IQBTTOwwb5rpkQxJOTC9Op9CBpOYyUWFqp4v/9MCYb1Qv31UU41iCuNd8Ja09Y38ShQZthl2Su1FuZlFP9SNOx0=)
+- [bad use of super](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAoLi1ILdLQ5LLRh4oBACpZDbQ=)
+- [avoid var](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAoSyxSqFCwVTA0MOCy0YeKAwBXow4j)
+- [avoid array constructor](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzs8rLlGoULBVyEstV3AsKkqs1NCEiufnpOrl5KdrVGhy2ehDtQAAbE8XoA==)
+- [avoid object constructor](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzs8rLlGoULBVyEstV/BPykpNLtHQhErk56Tq5eSna1RoctnoQ/UAAIUQF/g=)
+- [avoid default params before regular ones](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIK81LLsnMz1MoSS0uUdBItDU00lFI0lSoBsopKCTn5xXn56Tq5eSnaySCxIGitUAMUqyhyWWjDzUIAI6+HKQ=)
+- [avoid document.write](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIyU8uzU3NK9ErL8osSdVQt8kwtCtJLS6x0Qcy1DW5bPShagHjbxWg)
+- [avoid eval](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBILUvM0VA3VNBWMFTX5LLRh8oAAG5XDkg=)
+- [avoid using cutting edge syntax](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzs8rzs9J1cvJT9eo0DHU0eSy0YfKAgDIYxDp)
+- [bad operator](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzs8rzs9J1cvJT9cwNFBQVDA00OSy0YcqAADw2REL)
+- [prefer isNaN](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlDITFPQyMzLSy0Kz0wpyVCwtbVV8Ev001SoBsopKACJWi4bfahyAPElFHA=)
+- [empty block](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAoKapUqAbSCgpAolYhObEkOUNBI1UTSZDLRh+qHgDUmBNk)
+- [Math is not a function](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIzs8rLlGoULBV8E0sydDQhArl56Tq5eSna1RoctnoQ1UDAPE3FcE=)
+- [expecting conditional](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlDITFPQqFCwVTA0MNBUqAYKKCgAiVouG32oGgDxpw/m)
+- [avoid const in for loops](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIyy9S0EjOzysuUchUsFUwsAZSNgqGBmCGtramQjVQkYICSEV+TqpeTn66RqYmUKiWy0YfagoA5wkaXQ==)
+- [depreciated property](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlAoz8xLyS/Xi48vKMovyY+P57LRh0oCAMUHEao=)
+- [typeof error](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlDITFPQKKksSM1PU8jMy0stCs9MKclQsLW1VVAvyM8vUNdUqAaqUlBIzs8rzs9J1cvJT9dQL0pNTKlU1wRK1HLZ6EMNAwA+Ah9N)
+- [generator missing yield](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsilOLsosKLHjUlBIK81LLsnMz9NSSMvP18jMS0mt0FSoBkooKCTn5xXn56Tq5eSnQyWAwrVcNvpQ3QCXVxtJ)
