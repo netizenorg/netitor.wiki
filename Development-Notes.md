@@ -1,6 +1,8 @@
-# Development
+# setup
 
-As with most node/javascript projects, you'll need to run `npm install` after cloning this repository to download it's dependencies.
+As with most node/javascript projects, you'll need to run `npm install` after cloning this repository (or your fork) to download it's dependencies.
+
+# workflow
 
 All the source code can be found in `src`. As mentioned before the `index.html` page is a working example and can be used to test changes you make to the source code. The `build` folder contains the compiled source code (which is used by `index.html`) and can be built by running `npm run build`. The build process will do the following:
 
