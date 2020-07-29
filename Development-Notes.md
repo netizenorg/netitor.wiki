@@ -4,7 +4,7 @@ As with most node/javascript projects, you'll need to run `npm install` after cl
 
 # workflow
 
-All the source code can be found in `src`. As mentioned before the `index.html` page is a working example and can be used to test changes you make to the source code. The `build` folder contains the compiled source code (which is used by `index.html`) and can be built by running `npm run build`. The build process will do the following:
+All the source code can be found in [sr](https://github.com/netizenorg/netitor/tree/master/src). As mentioned before the [index.html](https://github.com/netizenorg/netitor/blob/master/index.html) page is a working example and can be used to test changes you make to the source code. The [build](https://github.com/netizenorg/netitor/tree/master/build) folder contains the compiled source code (which is [used by index.html](https://github.com/netizenorg/netitor/blob/master/index.html#L78)) and can be built by running `npm run build`. The build process will do the following:
 
 1. First it'll run `npm run lint` to make sure all the srouce code conforms to the [JavaScript Standard Style](https://standardjs.com/), if it does not then it will throw errors in the console letting you know what line is off (I recommend installing the the [JS Standard plugin](https://standardjs.com/#are-there-text-editor-plugins) in your code editor so you spot lint errors while you code rather than having to bounce back and fourth between your editor and console everytime you build)
 
