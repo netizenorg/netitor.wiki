@@ -1,8 +1,11 @@
 # setup
 
-As with most node/javascript projects, you'll need to run `npm install` after cloning this repository (or your fork) to download it's dependencies.
+As with most node/javascript projects, you'll need to run `npm install` after cloning this repository (or your fork) to download it's dependencies. After which point the general workflow we use looks like this:
+  - make some changes
+  - run the build script `npm run build`
+  - test your changes by viewing the example/demo page [`index.html`](https://github.com/netizenorg/netitor/blob/master/index.html) locally
 
-# workflow
+## Workflow
 
 All the source code can be found in [src](https://github.com/netizenorg/netitor/tree/master/src). As mentioned before the [index.html](https://github.com/netizenorg/netitor/blob/master/index.html) page is a working example and can be used to test changes you make to the source code. The [build](https://github.com/netizenorg/netitor/tree/master/build) folder contains the compiled source code (which is [used by index.html](https://github.com/netizenorg/netitor/blob/master/index.html#L78)) and can be built by running `npm run build`. The build process will do the following:
 
@@ -14,6 +17,11 @@ All the source code can be found in [src](https://github.com/netizenorg/netitor/
 
 To make things easier, you can alternatively run `npm run watch` which will listen for any changes to any js files in `src` and auto-run the build process for you everytime you make changes. **NOTE:** this only watches chaanges to js files, so any changes to `js/css/main.css` requires a manually running `npm run build` or `npm run compile-css` directly.
 
+## Testing 
+
+It's important to test any changes you make, the simplest/quickest way to test something is to open the example/demo page [`index.html`](https://github.com/netizenorg/netitor/blob/master/index.html) locally in your browser (after creating a new build with your changes). This demo page creates an instance of the Neitor called `ne` which you can access in your browser's developer console to test further. For example, if you'd like to test a newly created theme, open the console and run: `ne.theme = 'my-new-theme'` (where 'my-new-theme' is the name of your new theme)
+
+Additionally, we've created an exhaustive list of examples for testing edu-info, errors and other things available in the [examples](https://github.com/netizenorg/netitor/wiki/Examples) page of this Wiki. Keep in mind, these are running on GitHub (not locally on your computer) so you won't see any local changes reflected here, but you can edit the URL, replacing `https://netizenorg.github.io/netitor/` (the part before `#code`) with your local path (for example `localhost:8000/`)
 
 ## Code Base overview
 
