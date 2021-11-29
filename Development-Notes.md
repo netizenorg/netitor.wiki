@@ -1,4 +1,4 @@
-### Setup
+## Setup
 
 As with most node/javascript projects, you'll need to run `npm install` after cloning this repository (or your fork) to download it's dependencies. After which point the general workflow we use looks like this:
   - make some changes
