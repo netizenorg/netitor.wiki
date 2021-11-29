@@ -7,6 +7,8 @@ This is a collection of examples in order to quickly test/demo different functio
 - [JS info](https://netizenorg.github.io/netitor/#code/eJyNlFFr2zAQx9/9KW6hEHtxnbQQKMzOixfYw8bGujL6Vlm62GKKHORLkxDy3SvFdm0vLRRsn477/SWd7uT409ef6Z/HX0soaK0WXuwMKKbzZIT6+uF+tPAA4gKZcAM7XCMx4AUzFVIy2tLq+m7UhEiSwsWDPlsRT2vf6aftBHFWikODV9zIDdUOAC91RcCZfmYVJCBKvl2jpogbZIRLhc7zxzUwDoYq2ltJHYpypLTUhHtL34qOrKM7KaiwsNQazV/nDOMFyrygFvh29hridUsuh4htNqhFWkgl/FrbrtQYhXZj5VZTqiT/53KaeU1otdWcZKlBGLZLtxlWfgDHJmjDpQHfyaUTfbEmhpuZG0wmfa5N31jsB6MiMkyLcm3n+gy38/kFl3+Qyz7I7d/gLs61ww/v4YNTPvO0j1ZSqXs6KLSqJ5Nn/tXRnEK4Oubnb3YKnt5Q/EZO/j6EQwjzmXuDV+jktbYZ7KTdxi5iQiyfbVm/y4rQ7sYfq5KJcdgVJ/D+74BLDXdFtiKbVbLo1UiuwO93gavksIa9HhgcWaeZJHDTpQGoKhx2gU2eK2TmnL1N2z79dg+Hzf3eMq5Bu1Xa0xp0dTztLm08re+yvdzu1/ECRSMyAw==): double click on various parts of the JavaScript code to see it's edu info/references
 
 # Friendly Errors
+### CORS
+- [403 forbidden image](https://netizenorg.github.io/netitor/#code/eJyNjrEOwiAURfd+BWGX1zaSGNO6u7ubFl4ALTwCpPTzVb7A5eac5eROdrg9KrG7XwzmCb7addOafuu8YctWZl4wF85yUjO3pcR8Bai1CqcoZL0KRR4aQ0y4O6xQrSsIeten49hEDIb/V3XthdBkhEKCNSHqDG/yFDQlCP049FL28jnK80W8Yut+AJTwP4Y=)
 
 ### HTML
 - [missing doctype](https://netizenorg.github.io/netitor/#code/eJyzyTC0y0jNyclXKM8vyklRtNEHCgAATc4G0w==)
