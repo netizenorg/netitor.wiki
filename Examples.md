@@ -61,8 +61,12 @@ This is a collection of examples in order to quickly test/demo different functio
 - [uppercase function name](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsikuqcxJteNSUEjJLFOoBtIKCsn5OflFVgrKaQYG1mCBtPy8Et20xNzMnEorheLEvGLd4tSizDQkyeLMqlQrBWdHH2cNI9OCCgUtBSNNkHQtl40+1AYboAV2Gak5OfkK5flFOSmKNvogEQD8rir1)
 - [bad gradient syntax](https://netizenorg.github.io/netitor/#code/eJxNjr0OwjAQg/c+xVUsIFE1C0uIugAzDCyMoUnaqNdclYSfgnh3UmBgsaXPsmWRb/eb4+mwgzb2WGUixBF1lQEoe4VncoCakDyHmWFs/QGGXCyM7C2OHIJ0oQjaW/MXBvvQHFZsuH/hWdZd4+niFAe0TktfNF4qq12cRxqWadyYpIyxxdR4ZaL8PRHpSNVqRIIbeVS5KCfyBgdYOGw=)
 - [specificity error](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsikuqcxJteNSUNBLLEpNVEjJLFOoBvIUFJLzc/KLrBSKUlOsgfxaLiCBIamcZmBgDRZIy88r0U1LzM3MqbRSKE7MK9YtTi3KTEOSLM6sSrVSMDUoqICYZ6MPtdoGaKxdRmpOTr5CeX5RToqijT5IBABBbzJM)
+[CSS rules missing selectors](https://netizenorg.github.io/netitor/#code/eJyzKS6pzEm141JQAKJqIFZQSM7PyS+yUkgvSk3NswaK1IIkbfShCgFGfw0J)
+<!--
+no longer supporting these rules, caused more confusion than they helped
 - [referencing missing animation](https://netizenorg.github.io/netitor/#code/eJxNjbEOwiAUAHe+4jXOpCwuSFjUuQ4ujsRC+pIHzwBRq/HfpergdMndcKbbDdvj6bCHqUaywpQ6k7cCYMQrPBsBzkycNayCUpuPCJyqDC4izRqKS0UWnzH8xYIPr2GtLvevdAmjq8hJJhdbqb7UpbyE6X9H04Z28kQMN840dqZfzBsYATFg)
 - [avoid single quotes](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsikuqcxJteNSUEjJLFOoBtIKCsn5OflFVgrKaQYG1mCBtPy8Et20xNzMnEorBfWQzNzUYgW/1HKFoPzcxDx1HYXi1KLMNCSlxZlVqVYKpgYFFSDBWi4bfagtNkBL7DJSc3LyFcrzi3JSFG30QSIAzdktFA==)
+-->
 
 ### JavaScript
 
