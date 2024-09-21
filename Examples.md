@@ -16,8 +16,7 @@ This is a collection of examples in order to quickly test/demo different functio
 - [attribute casing](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsskwVAjxDPFxtVVKL0pNLcnMS1eyy0jNyclXKM8vyklRtNHPMLQDAL+pEN0=)
 - [attribute doesn't exist](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsskwVMhNTczLzEu3VUovSk0tAbKU7DJSc3LyFcrzi3JSFG30MwztAPkVEjo=)
 - [attribute misspelled](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsskwVCgpyUm1VUovSk0tycxLV7LLSM3JyVcozy/KSVG00c8wtAMAwCQRFA==)
-- [attribute repeated](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsskwVCjJLMlJtVVKL0pNLcnMS1fCELDLSM3JyVcozy/KSVG00c8wtAMAO3MXlQ==)
-- [attribute extra spaces](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsskwVCjJLMlJtVVKL0pNLcnMSy9WAIG0/JzsYiW7jNScnHyF8vyinBRFG/0MQzsAnbAUrw==)
+- [attribute repeated](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsskwVCjJLMlJtVVKL0pNLcnMS1fCELDLSM3JyVcozy/KSVG00c8wtAMAO3MXlQ==) <!-- - [attribute extra spaces](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsskwVCjJLMlJtVVKL0pNLcnMSy9WAIG0/JzsYiW7jNScnHyF8vyinBRFG/0MQzsAnbAUrw==) -->
 - [attribute single quotes](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsskwVCjJLMlJtVVPL0pNLcnMSy9Wt8tIzcnJVyjPL8pJUbTRzzC0AwDo8xH6)
 - [attribute missing value](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjsskwVCjJLMlJtbXLSM3JyVcozy/KSVG00c8wtAMAMBsN5A==)
 - [missing alt attribute](https://netizenorg.github.io/netitor/#code/eJyzUXTxdw6JDHBVyCjJzbHjssnMTVcoLkq2VcooKSmw0tdPTs1JTSrKLKksT9ZLzs/Vz8xNTE8tNjQ1iNfPyczRTSpN0rXQyypIV7IDAKNuGNk=)
