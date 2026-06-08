@@ -32,7 +32,8 @@ The vast majority of the code is in [`src/main.js`](https://github.com/netizenor
   - [`src/linters/`](https://github.com/netizenorg/netitor/tree/master/src/linters): this directory contains all the logic used to create the friendly error messages the 'lint-error' event object returned by the event listener every time the netitor spots an issue in the code.
   - [`src/prependProxyURL.js`](https://github.com/netizenorg/netitor/blob/master/src/prependProxyURL.js) this handles applying the proxy URLs to necessary paths when the `addCustomRoot()` [method](https://github.com/netizenorg/netitor#methods) is used.
   - [`index.html`](https://github.com/netizenorg/netitor/blob/master/index.html): this is the live demo page
-  - [`theme/`](https://github.com/netizenorg/netitor/tree/master/theme) this is the live theme creator app
+  - [`theme-editor/`](https://github.com/netizenorg/netitor/tree/master/theme-editor) this is the live theme creator app
+  - [`copy-editor/`](https://github.com/netizenorg/netitor/tree/master/copy-editor) this is the live edu-text copy editor app
 
 ## NPM Scripts
   - `npm run build`: this is the script that creates (compiles) the library files itself (and places them in the `build/` directory).
